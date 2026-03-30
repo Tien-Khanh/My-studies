@@ -1,0 +1,43 @@
+body{
+    background-color: #1c1c1d;
+}
+
+.header{
+    background-color: #252728;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+span{
+    color: white;
+    font-size: 110%;
+    margin: 15px;
+    
+}
+
+.phan-than {
+    display: flex; 
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    height: 100%;
+}
+
+.main-area{
+    flex: 3;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+.main-area img{
+    width: 60%;
+    align-items: center;
+    margin: 0% 20%;
+}
+
+.menu, .chat{
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
